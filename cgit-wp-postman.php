@@ -4,7 +4,7 @@
  * Plugin Name:  Castlegate IT WP Postman
  * Plugin URI:   https://github.com/castlegateit/cgit-wp-postman
  * Description:  Flexible contact form plugin for WordPress.
- * Version:      3.4.2
+ * Version:      3.4.3
  * Requires PHP: 8.2
  * Author:       Castlegate IT
  * Author URI:   https://www.castlegateit.co.uk/

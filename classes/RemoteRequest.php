@@ -85,8 +85,6 @@ class RemoteRequest
         $result = curl_exec($ch);
         $error = curl_error($ch);
 
-        curl_close($ch);
-
         if (is_string($result)) {
             return $result;
         }
